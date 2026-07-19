@@ -26,7 +26,7 @@ A Python script designed to automate system maintenance on Fedora KDE Plasma by 
 
 1. Clone the repository to your local system:
    ```bash
-   git clone [https://github.com/yourusername/updateRitual.git]
+   git clone [https://github.com/mdahnaftazwar/updateRitual.git]
    cd updateRitual
 
 2. Make sure the script matches your environment variables. The default system commands configured within the application lists are:
